@@ -1,0 +1,8 @@
+readme.md
+docs/
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
